@@ -7,7 +7,7 @@ body {
 }
 
 header {
-    background-color: cream;
+    background-color: blue;
     color: white;
     padding: 20px;
     text-align: center;
@@ -49,7 +49,7 @@ h2, h3 {
 }
 
 .card {
-    background-color: cream;
+    background-color: blue;
     color: white;
     padding: 15px;
     border-radius: 5px;
@@ -64,7 +64,7 @@ h2, h3 {
 }
 
 .contact-highlight {
-    background-color: cream;
+    background-color: blue;
     color: white;
     text-align: center;
 }
